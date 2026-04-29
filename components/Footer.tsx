@@ -145,11 +145,11 @@ export default function Footer() {
             <div className="text-secondary-500 text-xs md:text-sm flex flex-wrap justify-center gap-x-4 md:gap-x-6 gap-y-1">
               <span className="flex items-center gap-1.5">
                 <span className="w-1 h-1 rounded-full bg-primary-500/50" />
-                KvK: [invullen]
+                KvK: 98081764
               </span>
               <span className="flex items-center gap-1.5">
                 <span className="w-1 h-1 rounded-full bg-primary-500/50" />
-                BTW: [invullen]
+                BTW: NL868351258B01
               </span>
             </div>
           </div>
